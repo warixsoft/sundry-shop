@@ -1,6 +1,4 @@
 .DS_Store
-.env
-.env.local
 .env.*.local
 *.log
 
@@ -17,7 +15,6 @@ coverage/
 build/
 *.iml
 .idea/
-.vscode/
 *.lock.bak
 
 android/.gradle/
@@ -37,3 +34,4 @@ ios/ServiceDefinitions.json
 
 supabase/.temp/
 supabase/.branches/
+config.bat
